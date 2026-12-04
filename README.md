@@ -1,7 +1,7 @@
 # MKV Video Player
 
 [![Node.js](https://img.shields.io/badge/Node.js-16%2B-green.svg)](https://nodejs.org/)
-[![Electron](https://img.shields.io/badge/Electron-39%2B-blue.svg)](https://electronjs.org/)
+[![Electron](https://img.shields.io/badge/Electron-45.6.1-blue.svg)](https://electronjs.org/)
 [![Express](https://img.shields.io/badge/Express-5.2.x-lightgrey.svg)](https://expressjs.com/)
 [![WebTorrent](https://img.shields.io/badge/WebTorrent-2.8.5-blue.svg)](https://webtorrent.io/)
 [![License](https://img.shields.io/badge/License-ISC-blue.svg)](LICENSE)
@@ -271,7 +271,7 @@ MKV-Player-WebTorrent/
 | Component            | Technology                    | Purpose                                   |
 | -------------------- | ----------------------------- | ----------------------------------------- |
 | **Backend**          | Node.js + Express 5.2.x       | HTTP server & API endpoints               |
-| **Desktop App**      | Electron 39+                  | Native cross-platform desktop wrapper     |
+| **Desktop App**      | Electron 45+                  | Native cross-platform desktop wrapper     |
 | **Security**         | Helmet + express-rate-limit   | Security headers & smart rate limiting    |
 | **Streaming**        | WebTorrent 2.8.5              | P2P video streaming                       |
 | **Video Processing** | FFmpeg-static + fluent-ffmpeg | Subtitle extraction & audio transcoding   |
@@ -358,7 +358,7 @@ overlay.hide();
 
    **Key Dependencies Installed:**
 
-- `electron` (39.x) - Desktop application framework
+- `electron` (45.x) - Desktop application framework
 - `@electron-forge/cli` - Build and packaging tools
 - `express` (5.2.x) - Web framework
 - `express-rate-limit` (8.2.1) - Smart rate limiting
